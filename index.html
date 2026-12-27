@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Kenan Acar — Tech Lead and Software Architecture Chapter Lead with 22+ years of experience in software architecture, modernization, distributed systems, retail and defense." />
   <meta name="theme-color" content="#0b1220" />
-  <title>Kenan Acar,MSc — Tech Lead & Software Architect</title>
+  <title>Kenan Acar, MSc | Software Architecture &amp; Engineering Leadership</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -77,13 +77,6 @@
       gap: 24px;
     }
 
-    .brand {
-      font-weight: 820;
-      letter-spacing: -0.02em;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-
     .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
     .nav-links a {
       color: var(--muted);
@@ -101,33 +94,13 @@
       align-items: stretch;
     }
 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 14px;
-      color: var(--brand);
-      font-weight: 760;
-      font-size: 0.86rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 16%, transparent);
-    }
-
     h1 {
       margin: 0;
       max-width: 800px;
       font-size: clamp(2.7rem, 7vw, 5.7rem);
       line-height: 0.98;
       letter-spacing: -0.065em;
+      word-spacing: 0.1em;
     }
 
     .role {
@@ -138,12 +111,21 @@
       color: var(--muted);
     }
 
+    .focus {
+      margin: 10px 0 0;
+      color: var(--brand);
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
     .intro {
       margin: 24px 0 0;
       max-width: 760px;
       font-size: 1.08rem;
       color: var(--muted);
     }
+
+    .intro + .intro { margin-top: 14px; }
 
     .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
     .button {
@@ -182,20 +164,7 @@
       justify-content: space-between;
     }
 
-    .monogram {
-      width: 78px;
-      height: 78px;
-      border-radius: 22px;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(145deg, var(--brand), var(--accent));
-      color: white;
-      font-size: 1.6rem;
-      font-weight: 850;
-      letter-spacing: -0.04em;
-    }
-
-    .profile-card h2 { margin: 24px 0 4px; font-size: 1.25rem; }
+    .profile-card h2 { margin: 0 0 4px; font-size: 1.25rem; }
     .profile-card p { margin: 0; color: var(--muted); }
     .profile-meta { display: grid; gap: 10px; margin-top: 26px; }
     .profile-meta a { text-decoration: none; color: var(--brand); font-weight: 680; overflow-wrap: anywhere; }
@@ -205,13 +174,14 @@
     .section-head h2 { margin: 0; font-size: clamp(1.8rem, 3.2vw, 2.65rem); letter-spacing: -0.045em; }
     .section-head p { margin: 0; color: var(--muted); font-size: 1.03rem; }
 
-    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .metric { border-radius: 18px; padding: 22px; }
-    .metric strong { display: block; font-size: 1.8rem; letter-spacing: -0.045em; color: var(--brand); }
-    .metric span { display: block; margin-top: 4px; color: var(--muted); font-size: 0.92rem; }
+    .metric { color: var(--brand); font-size: clamp(1.4rem, 2.2vw, 1.8rem); font-weight: 700; line-height: 1.3; letter-spacing: -0.045em; }
 
     .expertise-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .expertise-card { border-radius: 18px; padding: 24px; }
+    .expertise-card.featured { border-color: var(--accent); }
+    .expertise-card .num { color: var(--brand); }
     .expertise-card h3 { margin: 0 0 8px; font-size: 1.06rem; }
     .expertise-card p { margin: 0; color: var(--muted); }
 
@@ -244,35 +214,25 @@
     .detail-body ul { margin-bottom: 0; padding-left: 1.2rem; }
     .detail-body li + li { margin-top: 8px; }
 
-    .education-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 18px; }
+    .panel + .panel { margin-top: 18px; }
+    .highlights .panel + .panel { margin-top: 0; }
+    .badges { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 16px; min-height: 270px; }
     .clean-list { display: grid; gap: 16px; }
     .clean-item { padding-bottom: 16px; border-bottom: 1px solid var(--line); }
     .clean-item:last-child { border-bottom: 0; padding-bottom: 0; }
     .clean-item strong { display: block; }
     .clean-item span { color: var(--muted); }
 
-    .tags { display: flex; flex-wrap: wrap; gap: 9px; }
-    .tag {
-      display: inline-flex;
-      padding: 7px 11px;
-      border-radius: 999px;
-      background: var(--brand-soft);
-      color: var(--brand);
-      font-size: 0.88rem;
-      font-weight: 720;
-    }
-
     footer { padding: 42px 0 58px; color: var(--muted); }
     .footer-inner { border-top: 1px solid var(--line); padding-top: 24px; display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
     .footer-inner a { color: var(--brand); text-decoration: none; font-weight: 680; }
 
     @media (max-width: 860px) {
-      .nav-links a:not(.keep-mobile) { display: none; }
       .hero { grid-template-columns: 1fr; padding-top: 62px; }
       .section-head { grid-template-columns: 1fr; gap: 10px; }
-      .metrics { grid-template-columns: repeat(2, 1fr); }
       .expertise-grid { grid-template-columns: 1fr 1fr; }
-      .education-grid, .highlights { grid-template-columns: 1fr; }
+      .expertise-card:last-child { grid-column: 1 / -1; }
+      .highlights { grid-template-columns: 1fr; }
       summary { grid-template-columns: 1fr auto; }
       summary .dates { grid-column: 1 / -1; }
     }
@@ -280,6 +240,7 @@
     @media (max-width: 560px) {
       .shell { width: min(calc(100% - 22px), var(--max)); }
       .nav { min-height: 60px; }
+      .nav-links { gap: 6px 14px; }
       .hero { padding-top: 44px; }
       .metrics, .expertise-grid { grid-template-columns: 1fr; }
       .actions .button { width: 100%; }
@@ -300,12 +261,11 @@
 <body>
   <header class="topbar">
     <div class="shell nav" aria-label="Primary navigation">
-      <a class="brand" href="#top">Kenan Acar</a>
       <nav class="nav-links">
         <a href="#expertise">Expertise</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
-        <a class="keep-mobile" href="https://www.linkedin.com/in/kenan-acar" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://www.linkedin.com/in/kenan-acar" target="_blank" rel="noreferrer">LinkedIn ↗</a>
       </nav>
     </div>
   </header>
@@ -313,20 +273,23 @@
   <main id="top">
     <div class="shell hero">
       <div>
-        <div class="eyebrow">Software Architecture · Technical Leadership</div>
-        <h1>Kenan Acar</h1>
-        <p class="role">Tech Lead &amp; Software Architecture Chapter Lead</p>
+        <h1>Kenan Acar, MSc</h1>
+        <p class="role">Software Architect &amp; Engineering Leader</p>
+        <p class="focus">Retail Technology · Platform Modernization · Engineering Strategy</p>
         <p class="intro">
-          I design and modernize software systems that must remain dependable in real-world operations.
-          Across retail, defense and platform modernization, I combine architecture, engineering excellence
-          and technical leadership to build maintainable products and stronger engineering teams.
+          I work on software that businesses rely on every day. A lot of it has been around for years, and I help
+          engineering teams modernize it step by step, until an old product becomes a platform they can keep building on.
+          I also help them work in a way that makes releases predictable.
+        </p>
+        <p class="intro">
+          I've been building software for more than twenty years, in retail, defense and enterprise. I'm still hands-on
+          with the code, and I also make architecture decisions and lead work across teams.
         </p>
       </div>
 
       <aside class="profile-card" aria-label="Profile summary">
         <div>
-          <div class="monogram" aria-hidden="true">KA</div>
-          <h2>Based in Istanbul, Türkiye</h2>
+          <h2>Istanbul, Türkiye</h2>
           <p>22+ years in software engineering, with leadership across global product and delivery environments.</p>
         </div>
         <div class="profile-meta">
@@ -339,29 +302,12 @@
     <section aria-labelledby="impact-title">
       <div class="shell">
         <div class="section-head">
-          <h2 id="impact-title">At a glance</h2>
-          <p>A compact view of the scope behind the profile—technical depth, product delivery, modernization and team leadership.</p>
+          <h2 id="impact-title">By the numbers</h2>
+          <p>A career built on technical depth, product delivery and modernization, with organizational leadership spanning teams and companies.</p>
         </div>
         <div class="metrics">
-          <div class="metric"><strong>22+</strong><span>Years in software engineering</span></div>
-          <div class="metric"><strong>3</strong><span>Global regions: EMEA, APAC and LATAM</span></div>
-          <div class="metric"><strong>5</strong><span>field products delivered across mobile teams</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="expertise" aria-labelledby="expertise-title">
-      <div class="shell">
-        <div class="section-head">
-          <h2 id="expertise-title">Core expertise</h2>
-        </div>
-        <div class="expertise-grid">
-          <article class="expertise-card"><h3>Software Architecture</h3><p>Modular monoliths, microservices, distributed systems, integration boundaries and maintainable platform design.</p></article>
-          <article class="expertise-card"><h3>Modernization</h3><p>Incremental evolution of legacy systems, Strangler Fig transitions, API enablement and product extraction.</p></article>
-          <article class="expertise-card"><h3>Engineering Excellence</h3><p>CI/CD, QA automation, repository migration, SDLC practices and architecture governance.</p></article>
-          <article class="expertise-card"><h3>Technical Leadership</h3><p>Team leadership, mentoring, stakeholder alignment, delivery risk management and architectural decision-making.</p></article>
-          <article class="expertise-card"><h3>Retail Platforms</h3><p>POS, mobile POS, self-checkout, pay-on-demand, stock management, logistics and promotion systems.</p></article>
-          <article class="expertise-card"><h3>Applied AI</h3><p>Pragmatic adoption of prompt engineering and agentic systems to improve engineering readiness.</p></article>
+          <div class="metric">22+ years in software engineering</div>
+          <div class="metric">EMEA, APAC and LATAM</div>
         </div>
       </div>
     </section>
@@ -394,6 +340,25 @@
       </div>
     </section>
 
+    <section id="expertise" aria-labelledby="expertise-title">
+      <div class="shell">
+        <div class="section-head">
+          <h2 id="expertise-title">Core expertise</h2>
+        </div>
+        <div class="expertise-grid">
+          <article class="expertise-card"><h3><span class="num">01 —</span> Software Architecture</h3><p>Modular monoliths, distributed systems, domain boundaries, architectural patterns and evolutionary architecture.</p></article>
+          <article class="expertise-card"><h3><span class="num">02 —</span> Legacy Modernization</h3><p>Incremental modernization, platform decomposition, API enablement and legacy-to-product transformation.</p></article>
+          <article class="expertise-card"><h3><span class="num">03 —</span> Engineering Leadership</h3><p>Multi-team leadership, talent development, mentoring, organizational alignment and engineering culture.</p></article>
+          <article class="expertise-card featured"><h3><span class="num">04 —</span> Engineering Governance</h3><p>Architecture decision records, release governance, quality gates, branching strategies and engineering standards.</p></article>
+          <article class="expertise-card"><h3><span class="num">05 —</span> Retail &amp; Payment Technologies</h3><p>POS, mobile POS, self-checkout, payment integrations, forecourt operations and back-office platforms.</p></article>
+          <article class="expertise-card featured"><h3><span class="num">06 —</span> Architecture Decision Science</h3><p>Multi-criteria decision-making, non-functional requirement prioritization, trade-off analysis and technology selection.</p></article>
+          <article class="expertise-card featured"><h3><span class="num">07 —</span> Security &amp; Reliability Engineering</h3><p>Secure communication, certificate lifecycle management, operational resilience and reliability engineering.</p></article>
+          <article class="expertise-card"><h3><span class="num">08 —</span> Applied AI &amp; Agentic Systems</h3><p>AI-assisted engineering workflows, operational intelligence, requirements analysis and human-in-the-loop automation.</p></article>
+          <article class="expertise-card"><h3><span class="num">09 —</span> Platform Engineering</h3><p>CI/CD, containerization, developer experience, observability and automated quality assurance.</p></article>
+        </div>
+      </div>
+    </section>
+
     <section id="experience" aria-labelledby="experience-title">
       <div class="shell">
         <div class="section-head">
@@ -413,7 +378,7 @@
                 <li>Led three mobile development teams and delivered five field products.</li>
                 <li>Led a five-developer modular-monolith initiative and supported its evolution into a standalone product.</li>
                 <li>Introduced reusable Web API capabilities, QA automation and engineering-excellence practices.</li>
-                <li>Contributed to TÜBİTAK and Technopark-funded R&amp;D preparation, justification and acceptance activities.</li>
+                <li>Authored R&amp;D project proposals and managed the technical processes of Technopark projects, contributing to the preparation, justification and acceptance of TÜBİTAK and Technopark-funded work.</li>
               </ul>
             </div>
           </details>
@@ -512,26 +477,24 @@
           <h2 id="education-title">Education &amp; learning</h2>
           <p>Formal education supported by continuous learning in architecture, security, cloud and leadership.</p>
         </div>
-        <div class="education-grid">
-          <article class="panel">
-            <h3>Education</h3>
-            <div class="clean-list">
-              <div class="clean-item"><strong>Yıldız Technical University</strong><span>MSc — Industrial Engineering / Technology and Innovation Management, 2025–2026</span></div>
-              <div class="clean-item"><strong>Anadolu University</strong><span>Business Administration, 2005–2011</span></div>
-              <div class="clean-item"><strong>Sakarya University</strong><span>Computer Programming, 2000–2002</span></div>
-            </div>
-          </article>
-          <article class="panel">
-            <h3>Selected certifications</h3>
-            <div class="tags">
-              <span class="tag">OWASP Top 10</span>
-              <span class="tag">Inclusive Tech Leadership</span>
-              <span class="tag">Big Data &amp; Cloud</span>
-              <span class="tag">Microservices Patterns</span>
-              <span class="tag">InfluxDB &amp; Telegraf</span>
-            </div>
-          </article>
-        </div>
+        <article class="panel">
+          <h3>Education</h3>
+          <div class="clean-list">
+            <div class="clean-item"><strong>Yıldız Technical University</strong><span>MSc — Industrial Engineering / Technology and Innovation Management, 2025–2026</span></div>
+            <div class="clean-item"><strong>Anadolu University</strong><span>Business Administration, 2005–2011</span></div>
+            <div class="clean-item"><strong>Sakarya University</strong><span>Computer Programming, 2000–2002</span></div>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>Certifications</h3>
+          <div class="badges">
+            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="22002e91-8e1f-4406-ae0f-8fa01ae74c96" data-share-badge-host="https://www.credly.com"></div>
+            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="d9de53b2-98b1-46f1-9b03-975f5ce36c50" data-share-badge-host="https://www.credly.com"></div>
+            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="5468cb10-99a8-4c75-8f7f-bee3b6278ed1" data-share-badge-host="https://www.credly.com"></div>
+            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="341ea5d9-35b3-48ef-a2b6-32fff2f8afee" data-share-badge-host="https://www.credly.com"></div>
+            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="03b79607-4257-48e0-8c92-400b6c92e025" data-share-badge-host="https://www.credly.com"></div>
+          </div>
+        </article>
       </div>
     </section>
   </main>
@@ -543,5 +506,6 @@
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 </body>
 </html>
